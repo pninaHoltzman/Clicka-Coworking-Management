@@ -1,37 +1,42 @@
-# Clicka – Coworking Management System  
+# Clicka – Coworking Management System
 
-מערכת לניהול מתחמי עבודה משותפים (Coworking Spaces), המאפשרת למנהלים ולעובדים לנהל חדרי ישיבות, סביבת עבודה ולאונג'ים, כולל תמחור, הזמנות ותשלומים.  
+מערכת מקיפה לניהול מתחמי עבודה משותפים (Coworking Spaces), המאפשרת למנהלים ולמשתמשים לנהל חדרי ישיבות, סביבות עבודה ולאונג'ים, כולל תמחור דינמי, הזמנות ותשלומים בסביבה מאובטחת וסקלאבילית.
 
 **English Summary:** Clicka is a comprehensive management platform for coworking spaces, allowing administrators and users to manage meeting rooms, work areas, lounges, dynamic pricing, bookings, and payments in a secure and scalable environment.
 
 ---
 
-## Features  
-- ניהול לוחות זמנים והזמנות – הזמנה וביטול חדרים בקלות.  
-- ניהול סביבות עבודה, חדרי ישיבות ולאונג'ים – יצירה ועדכון של משאבים.  
-- מודול תמחור חי ודינמי – כולל היסטוריית שינויים ושכבות מחיר.  
-- דוחות וניהול תשלומים – מעקב תשלומים, הפקת חשבוניות וסטטוס תשלום.  
-- הרשאות משתמשים ומנהלים – שליטה מלאה בגישה למערכת.  
+## Features
+- **ניהול לוחות זמנים והזמנות** – מערכת המאפשרת הזמנה וביטול חדרים בקלות ובזמן אמת.
+- **ניהול משאבים וחללי עבודה** – יצירה, עדכון וניהול של חדרים, עמדות עבודה ולאונג'ים.
+- **מודול תמחור דינמי** – ניהול מחירונים משתנים ושכבות מחיר בהתאם לסוג המשאב וזמן השימוש.
+- **דוחות וניהול תשלומים** – מעקב אחר היסטוריית תשלומים, סטטוס הזמנה ונתונים לחיוב וניהול חשבונאי.
+- **מערכת הרשאות (RBAC)** – שליטה מלאה בגישה למערכת והפרדה בין הרשאות מנהל (Admin) למשתמש קצה.
 
 ---
 
-## Tech Stack  
-| Layer       | Technologies |
-|-------------|--------------|
-| Frontend    | React 18, TypeScript, Axios |
-| Backend     | .NET 8 Minimal API, Entity Framework Core (DB First), MySQL |
-| Other       | Swagger, Render Deployment |
+## Tech Stack
+| שכבה | טכנולוגיות |
+| :--- | :--- |
+| **Frontend** | React 18, TypeScript, Axios, Tailwind CSS |
+| **Backend** | Node.js, Express, TypeScript |
+| **Shared** | Shared Types Library (Type Safety & Code Reuse) |
+| **Environment** | Monorepo Structure (NPM Workspaces) |
 
 ---
 
-## Project Structure  
-- **Client (Frontend):** תיקיית `ToDoListClient` – קוד React.  
-- **Server (Backend):** תיקיית `ToDoListServer` – API ב־.NET.  
-- **Database:** MySQL מנוהל באמצעות Entity Framework.  
+## Project Structure
+המערכת מבוססת על ארכיטקטורת **Monorepo** המאפשרת שיתוף קוד וטיפוסים בין חלקי המערכת:
+
+- **Client (Frontend):** תיקיית `packages/frontend` – ממשק משתמש מתקדם ב-React.
+- **Server (Backend):** תיקיית `packages/backend` – שרת API ב-Node.js המנהל את הלוגיקה העסקית.
+- **Shared Types:** תיקיית `packages/shared-types` – ספריית טיפוסים משותפת המבטיחה סנכרון מלא (Type Safety) בין הלקוח לשרת.
 
 ---
 
-## Installation & Setup  
-1. שיבטו (clone) את הרפוזיטורי:  
-   ```bash
-   git clone https://github.com/pninaHoltzman/Clicka-Coworking-Management.git
+## Installation & Setup
+
+### 1. שיבוט הפרויקט
+```bash
+git clone [https://github.com/pninaHoltzman/Clicka-Coworking-Management.git](https://github.com/pninaHoltzman/Clicka-Coworking-Management.git)
+cd Clicka-Coworking-Management
